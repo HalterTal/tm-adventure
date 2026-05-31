@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+build/
+
+# Compiled files
+*.exe
+*.o
+*.dll
+*.obj
+*.pdb
+*.ilk
+
+# Game run artifacts
+*.steps
+*.result
+
+# Logs
+*.log
+
+# OS metadata
+.DS_Store
