@@ -185,16 +185,6 @@ roomId|question|answer1|answer2|answer3|answer4|correctIndex
 
 The `correctIndex` value is zero-based, so valid answers are indexed from `0` to `3`.
 
-## Screenshots
-
-Screenshots can be added here in a future `docs/screenshots/` folder to show:
-
-- Main menu.
-- Two-player gameplay.
-- Fog-of-war visibility.
-- Riddle interaction.
-- Map progression.
-
 ## Future Improvements
 
 - Add automated tests for map parsing, riddle loading, and object interactions.
